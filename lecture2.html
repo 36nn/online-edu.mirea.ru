@@ -1,0 +1,181 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Лекция 2: Переменные и типы данных - Дистанционное обучение РТУ МИРЭА</title>
+    <link rel="stylesheet" href="css/styles.css">
+    <link rel="stylesheet" href="css/yui/yui-moodlesimple.css">
+</head>
+<body class="format-site path-mod-folder-view dir-ltr lang-ru yui-skin-sam yui3-skin-sam">
+    <div id="page-wrapper">
+        <header>
+            <nav class="navbar navbar-expand-lg navbar-dark bg-primary">
+                <div class="container">
+                    <a class="navbar-brand" href="index.html">
+                        <img src="assets/MIREA_Gerb_Colour-2.png" height="40" alt="РТУ МИРЭА">
+                        Дистанционное обучение
+                    </a>
+                </div>
+            </nav>
+        </header>
+
+        <div id="page" class="container-fluid">
+            <div class="row">
+                <div class="col-12">
+                    <nav aria-label="breadcrumb">
+                        <ol class="breadcrumb">
+                            <li class="breadcrumb-item"><a href="index.html">Главная</a></li>
+                            <li class="breadcrumb-item"><a href="course.html">Программирование на Python</a></li>
+                            <li class="breadcrumb-item active">Лекция 2: Переменные и типы данных</li>
+                        </ol>
+                    </nav>
+
+                    <h1>Лекция 2: Переменные и типы данных</h1>
+
+                    <div class="card mb-4">
+                        <div class="card-header">
+                            <h3>Переменные в Python</h3>
+                        </div>
+                        <div class="card-body">
+                            <p>Переменная - это имя, которое ссылается на объект в памяти компьютера.</p>
+                            <div class="code-block">
+                                <pre><code># Примеры переменных
+name = "Иван"
+age = 20
+height = 175.5
+is_student = True</code></pre>
+                            </div>
+                            <p><strong>Правила命名变量:</strong></p>
+                            <ul>
+                                <li>Имя может содержать буквы, цифры и подчеркивание</li>
+                                <li>Не может начинаться с цифры</li>
+                                <li>Не должно совпадать с ключевыми словами Python</li>
+                                <li>Рекомендуется использовать snake_case стиль</li>
+                            </ul>
+                        </div>
+                    </div>
+
+                    <div class="card mb-4">
+                        <div class="card-header">
+                            <h3>Основные типы данных</h3>
+                        </div>
+                        <div class="card-body">
+                            <h4>1. Числа (int, float)</h4>
+                            <div class="code-block">
+                                <pre><code># Целые числа
+x = 10
+y = -5
+
+# Вещественные числа
+pi = 3.14159
+temperature = 23.5
+
+# Операции с числами
+sum = x + y  # 5
+product = x * y  # -50
+division = x / 3  # 3.333...</code></pre>
+                            </div>
+
+                            <h4>2. Строки (str)</h4>
+                            <div class="code-block">
+                                <pre><code># Создание строк
+name = "Привет"
+message = 'Hello World'
+
+# Конкатенация строк
+full_message = name + ", " + message
+
+# Форматирование строк
+greeting = f"Привет, {name}!"</code></pre>
+                            </div>
+
+                            <h4>3. Списки (list)</h4>
+                            <div class="code-block">
+                                <pre><code># Создание списка
+numbers = [1, 2, 3, 4, 5]
+fruits = ["яблоко", "банан", "апельсин"]
+
+# Доступ к элементам
+first_fruit = fruits[0]  # "яблоко"
+last_number = numbers[-1]  # 5
+
+# Добавление элементов
+fruits.append("груша")
+numbers.insert(0, 0)</code></pre>
+                            </div>
+
+                            <h4>4. Словари (dict)</h4>
+                            <div class="code-block">
+                                <pre><code># Создание словаря
+student = {
+    "name": "Иван",
+    "age": 20,
+    "group": "ИВТ-41"
+}
+
+# Доступ к значениям
+name = student["name"]
+age = student.get("age", 18)  # с значением по умолчанию
+
+# Добавление пары ключ-значение
+student["average_score"] = 4.5</code></pre>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="card mb-4">
+                        <div class="card-header">
+                            <h3>Функция type()</h3>
+                        </div>
+                        <div class="card-body">
+                            <p>Для определения типа данных используется функция <code>type()</code>:</p>
+                            <div class="code-block">
+                                <pre><code>print(type(42))        # <class 'int'>
+print(type(3.14))      # <class 'float'>
+print(type("hello"))   # <class 'str'>
+print(type([1,2,3]))   # <class 'list'>
+print(type({"key": "value"}))  # <class 'dict'></code></pre>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="alert alert-success">
+                        <h4><i class="fa fa-check-circle"></i> Практическое задание</h4>
+                        <p>Создайте программу, которая:</p>
+                        <ol>
+                            <li>Запрашивает у пользователя имя и возраст</li>
+                            <li>Сохраняет эти данные в переменные соответствующих типов</li>
+                            <li>Выводит информацию о типах данных</li>
+                            <li>Создает список с этими данными и словарь</li>
+                        </ol>
+                    </div>
+
+                    <div class="text-center mb-4">
+                        <a href="lecture1.html" class="btn btn-secondary">← Предыдущая лекция</a>
+                        <a href="course.html" class="btn btn-primary">Назад к курсу</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <style>
+        .code-block {
+            background: #f8f9fa;
+            border: 1px solid #e9ecef;
+            border-radius: 4px;
+            padding: 15px;
+            margin: 10px 0;
+            font-family: 'Courier New', monospace;
+            overflow-x: auto;
+        }
+
+        .breadcrumb {
+            background: #f8f9fa;
+            padding: 10px 15px;
+            border-radius: 4px;
+        }
+    </style>
+</body>
+</html>
